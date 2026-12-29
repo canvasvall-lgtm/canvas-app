@@ -1,0 +1,31 @@
+# Compilación y dependencias
+/dist
+/node_modules
+/.wrangler
+npm-debug.log
+
+# Tests
+/coverage
+/e2e/.results
+/playwright-report
+
+# Secretos y copias de datos reales: nunca al repositorio
+.env
+.env.*
+!.env.example
+/supabase/.temp
+/*.csv
+/backups
+
+# Editores y sistema
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Claude Code: se comparten CLAUDE.md, skills, agentes y hooks; lo local no. Volcados de Git Bash
+/.claude/settings.local.json
+/.claude/worktrees/
+*.stackdump

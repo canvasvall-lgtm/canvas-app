@@ -1,0 +1,9 @@
+{
+  "name": "CANVAS — Academia de Dibujo y Pintura",
+  "short_name": "CANVAS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EEF5FF",
+  "theme_color": "#2350A0",
+  "icons": [{ "src": "/icons/logo.jpg", "sizes": "300x300", "type": "image/jpeg" }]
+}

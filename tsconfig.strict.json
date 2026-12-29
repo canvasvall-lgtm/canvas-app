@@ -1,0 +1,18 @@
+{
+  // Lógica de negocio y acceso a datos: aquí sí con todas las comprobaciones. Lo nuevo entra solo.
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": { "strict": true },
+  "include": ["src/domain", "src/core", "src/vite-env.d.ts"],
+  // Heredados de la versión en un solo fichero: al tiparlos del todo, quítalos de esta lista
+  "exclude": [
+    "src/domain/attendance.ts",
+    "src/domain/fees.ts",
+    "src/domain/finance.ts",
+    "src/domain/groups.ts",
+    "src/domain/notifications.ts",
+    "src/domain/teacher-pay.ts",
+    "src/core/data",
+    "src/core/services",
+    "**/*.spec.ts"
+  ]
+}
