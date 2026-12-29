@@ -1,0 +1,11 @@
+{
+  // Publicación en Cloudflare Workers: https://canvas-app.canvas-vall.workers.dev
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "canvas-app",
+  "compatibility_date": "2026-12-01",
+  // Compila antes de publicar aunque el panel de Cloudflare no tenga comando de build
+  "build": { "command": "npm run build" },
+  // Cada versión subida tiene su propia dirección para probarla antes de publicarla
+  "preview_urls": true,
+  "assets": { "directory": "./dist" },
+}

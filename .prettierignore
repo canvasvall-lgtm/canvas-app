@@ -1,0 +1,6 @@
+# Generado: no se formatea
+dist/
+.wrangler/
+coverage/
+playwright-report/
+package-lock.json

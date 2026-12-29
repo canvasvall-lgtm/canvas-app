@@ -1,0 +1,17 @@
+{
+  // Toda la app. Sin `strict`: las pantallas vienen de JavaScript y se irán tipando poco a poco
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "paths": { "#backend": ["./src/core/backend/real.ts"] },
+    "strict": false,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true
+  },
+  "include": ["src"]
+}
