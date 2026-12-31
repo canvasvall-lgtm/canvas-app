@@ -57,3 +57,7 @@ npm run format
   la raíz del repositorio.
 - **Tipos**: `domain/` y `core/` van en estricto, salvo los heredados listados en `tsconfig.strict.json`.
   Al tocar uno de ellos, intenta tiparlo y sacarlo de la lista.
+
+## Contexto de negocio
+
+Reglas decididas por Laura, datos y pendientes que no se ven en el código: @docs/CONTEXTO_NEGOCIO.md
